@@ -1,0 +1,27 @@
+{
+  "version": 6,
+  "cmakeMinimumRequired": {
+    "major": 3,
+    "minor": 24,
+    "patch": 0
+  },
+  "configurePresets": [
+    {
+      "name": "arm-gcc-ninja",
+      "displayName": "ARM GCC + Ninja",
+      "generator": "Ninja",
+      "binaryDir": "${sourceDir}/build",
+      "cacheVariables": {
+        "CMAKE_TOOLCHAIN_FILE": "${sourceDir}/cmake/arm-none-eabi-toolchain.cmake",
+        "CMAKE_MAKE_PROGRAM": "C:/Users/amkma/Downloads/Programs/ninja-win/ninja.exe",
+        "ARM_GNU_TOOLCHAIN_ROOT": "C:/Users/amkma/Downloads/Programs/arm-gnu-toolchain-15.2.rel1-mingw-w64-x86_64-arm-none-eabi"
+      }
+    }
+  ],
+  "buildPresets": [
+    {
+      "name": "arm-gcc-ninja",
+      "configurePreset": "arm-gcc-ninja"
+    }
+  ]
+}

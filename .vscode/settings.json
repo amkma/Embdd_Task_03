@@ -1,0 +1,8 @@
+{
+	"cmake.useCMakePresets": "always",
+	"cmake.generator": "Ninja",
+	"cmake.makeProgram": "C:/Users/amkma/Downloads/Programs/ninja-win/ninja.exe",
+	"cmake.configureSettings": {
+		"CMAKE_MAKE_PROGRAM": "C:/Users/amkma/Downloads/Programs/ninja-win/ninja.exe"
+	}
+}
